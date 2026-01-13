@@ -12,9 +12,23 @@
 		93F200022EE7124D0030E5F5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F2FFFC2EE7124D0030E5F5 /* ContentView.swift */; };
 		93F200032EE7124D0030E5F5 /* DoseMateApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F2FFFD2EE7124D0030E5F5 /* DoseMateApp.swift */; };
 		93F200042EE7124D0030E5F5 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F2FFFE2EE7124D0030E5F5 /* Item.swift */; };
+		93F2000D2EE7F6590030E5F5 /* AppStateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F2000C2EE7F6570030E5F5 /* AppStateManager.swift */; };
+		93F2000F2EE7F7E70030E5F5 /* AppColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F2000E2EE7F7E00030E5F5 /* AppColor.swift */; };
+		93F200112EE7F9EB0030E5F5 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F200102EE7F9EA0030E5F5 /* SplashView.swift */; };
+		93F200132EE7FEFF0030E5F5 /* Color.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F200122EE7FEFC0030E5F5 /* Color.swift */; };
+		93F200252EE9B6A90030E5F5 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F200242EE9B6A70030E5F5 /* AppRouter.swift */; };
+		93F200D12EEE6CC50030E5F5 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F200D02EEE6CC00030E5F5 /* RootView.swift */; };
+		93F200D72EEE78D90030E5F5 /* HomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F200D62EEE78D20030E5F5 /* HomeScreen.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		93F2000C2EE7F6570030E5F5 /* AppStateManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStateManager.swift; sourceTree = "<group>"; };
+		93F2000E2EE7F7E00030E5F5 /* AppColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColor.swift; sourceTree = "<group>"; };
+		93F200102EE7F9EA0030E5F5 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		93F200122EE7FEFC0030E5F5 /* Color.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Color.swift; sourceTree = "<group>"; };
+		93F200242EE9B6A70030E5F5 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		93F200D02EEE6CC00030E5F5 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		93F200D62EEE78D20030E5F5 /* HomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeScreen.swift; sourceTree = "<group>"; };
 		93F2FFE62EE711E60030E5F5 /* DoseMate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DoseMate.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		93F2FFF92EE7124D0030E5F5 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		93F2FFFB2EE7124D0030E5F5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -34,6 +48,45 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		93F200D22EEE74330030E5F5 /* Helper */ = {
+			isa = PBXGroup;
+			children = (
+				93F200242EE9B6A70030E5F5 /* AppRouter.swift */,
+				93F2000E2EE7F7E00030E5F5 /* AppColor.swift */,
+				93F2000C2EE7F6570030E5F5 /* AppStateManager.swift */,
+				93F200D32EEE74420030E5F5 /* Extension */,
+			);
+			path = Helper;
+			sourceTree = "<group>";
+		};
+		93F200D32EEE74420030E5F5 /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				93F200122EE7FEFC0030E5F5 /* Color.swift */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		93F200D42EEE745C0030E5F5 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				93F200D52EEE75980030E5F5 /* Main */,
+				93F200102EE7F9EA0030E5F5 /* SplashView.swift */,
+				93F200D62EEE78D20030E5F5 /* HomeScreen.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		93F200D52EEE75980030E5F5 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				93F2FFFD2EE7124D0030E5F5 /* DoseMateApp.swift */,
+				93F2FFFC2EE7124D0030E5F5 /* ContentView.swift */,
+				93F200D02EEE6CC00030E5F5 /* RootView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
 		93F2FFDD2EE711E60030E5F5 = {
 			isa = PBXGroup;
 			children = (
@@ -63,9 +116,9 @@
 			children = (
 				93F2FFFA2EE7124D0030E5F5 /* Preview Content */,
 				93F2FFFB2EE7124D0030E5F5 /* Assets.xcassets */,
-				93F2FFFC2EE7124D0030E5F5 /* ContentView.swift */,
-				93F2FFFD2EE7124D0030E5F5 /* DoseMateApp.swift */,
 				93F2FFFE2EE7124D0030E5F5 /* Item.swift */,
+				93F200D22EEE74330030E5F5 /* Helper */,
+				93F200D42EEE745C0030E5F5 /* Views */,
 			);
 			path = DoseMate;
 			sourceTree = "<group>";
@@ -147,7 +200,14 @@
 			files = (
 				93F200022EE7124D0030E5F5 /* ContentView.swift in Sources */,
 				93F200032EE7124D0030E5F5 /* DoseMateApp.swift in Sources */,
+				93F200132EE7FEFF0030E5F5 /* Color.swift in Sources */,
+				93F200D12EEE6CC50030E5F5 /* RootView.swift in Sources */,
 				93F200042EE7124D0030E5F5 /* Item.swift in Sources */,
+				93F200252EE9B6A90030E5F5 /* AppRouter.swift in Sources */,
+				93F200D72EEE78D90030E5F5 /* HomeScreen.swift in Sources */,
+				93F2000F2EE7F7E70030E5F5 /* AppColor.swift in Sources */,
+				93F2000D2EE7F6590030E5F5 /* AppStateManager.swift in Sources */,
+				93F200112EE7F9EB0030E5F5 /* SplashView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
